@@ -541,7 +541,7 @@
       "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
       "authors": [
         "Andy Zeyi Liu",
-        "Hoaran Sun",
+        "Haoran Sun",
         "Yagiz Devre",
         "Lukas Kuhn",
         "Michael Li",
@@ -1127,7 +1127,7 @@
         "Andrew W. Lo"
       ],
       "arxiv_id": "2612.06081v1",
-      "summary": "Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials.gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-quarters, 2018-2024), adding structured revision history to a baseline of current registry fields and protocol text reduced three-class Brier loss by 1.06% (paired 95% CI 0.98% to 1.15%). Among the 5% of trial-quarters flagged at each quarter end, the proportion followed by an early-stopping report within 12 months rose from 12.8% to 14.0% (95% CI for the difference, 0.9 to 1.4 percentage points). On the test years shared by all horizons (2018-2022), structured history reduced loss by 1.10% at 6 months and 1.02% at 12 months, and by less at 24 and 36 months (0.70% and 0.50%). Gains were largest after recent changes: among trial-quarters whose enrollment was revised in the past three months, history reduced Brier loss by 2.56% (2.25% to 2.86%), versus 0.44% in records not updated for more than a year. In those enrollment-revised trial-quarters, history also raised early-stopping average precision from 0.093 to 0.162."
+      "summary": "Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials$.$gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-quarters, 2018-2024), adding structured revision history to a baseline of current registry fields and protocol text reduced three-class Brier loss by 1.06% (paired 95% CI 0.98% to 1.15%). Among the 5% of trial-quarters flagged at each quarter end, the proportion followed by an early-stopping report within 12 months rose from 12.8% to 14.0% (95% CI for the difference, 0.9 to 1.4 percentage points). On the test years shared by all horizons (2018-2022), structured history reduced loss by 1.10% at 6 months and 1.02% at 12 months, and by less at 24 and 36 months (0.70% and 0.50%). Gains were largest after recent changes: among trial-quarters whose enrollment was revised in the past three months, history reduced Brier loss by 2.56% (2.25% to 2.86%), versus 0.44% in records not updated for more than a year. In those enrollment-revised trial-quarters, history also raised early-stopping average precision from 0.093 to 0.162."
     },
     {
       "title": "An Efficient Autonomous Exploration Method based on Frontier and Space Division for Quadrotors",
@@ -4339,9 +4339,9 @@
     {
       "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting",
       "authors": [
-        "Sayan Dhana",
-        "Aryan Bhambub",
-        "Selvaraju Natarajana"
+        "Sayan Dhan",
+        "Aryan Bhambu",
+        "Selvaraju Natarajan"
       ],
       "arxiv_id": "2612.05357v1",
       "summary": "Financial volatility forecasting remains challenging due to volatility persistence, nonstationarity, and abrupt market fluctuations. Existing structured neural stochastic differential equations (SDEs) incorporate observations through learned transformations rather than directly using changes in the observed path to drive latent dynamics. We propose a mean-reverting neural controlled stochastic differential equation (ReC-SDE) that decomposes the latent drift into learnable coordinate wise mean reversion and an observation path controlled neural term, while retaining multiplicative latent diffusion. This decomposition enables direct responses to observed fluctuations while counteracting excessive latent state growth. We further introduce a heteroskedastic extension (HReC-SDE) with a novel variance augmented diffusion mechanism that decouples the overall magnitude of stochastic variation from its coordinate-wise modulation. The mechanism combines a positive stochastic variance process motivated by continuous time GARCH diffusion limits with bounded state-dependent diffusion. Under stated assumptions, we establish finite horizon well-posedness, variance positivity, dissipativity, and initial-state perturbation bounds, together with almost sure exponential stability of ReC-SDE under stronger conditions. The proposed models achieve the two lowest mean squared errors across all evaluated financial volatility series and the best average performance ranks. HReC-SDE achieves the lowest QLIKE on most series. Ablation experiments demonstrate the effectiveness of the architectural components, while additional evaluations show the point-forecasting advantages of ReC-SDE across varying forecast horizons and missing observation settings."
