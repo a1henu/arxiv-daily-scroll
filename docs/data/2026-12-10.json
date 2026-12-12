@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "paper_count": 499,
+  "paper_count": 500,
   "papers": [
     {
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
@@ -9634,6 +9634,23 @@
       "abs_url": "https://arxiv.org/abs/2612.15952",
       "pdf_url": "https://arxiv.org/pdf/2612.15952.pdf",
       "summary": "The most accurate keypoint estimators lean on choices tied to one domain: pretraining on a corpus curated for humans, extra pose datasets, anatomical priors built into the architecture, or hand-tuned heatmap bandwidths. Each must be redone for a new set of keypoints. We introduce RF-Keypoint, a top-down pose estimator that uses none of them. RF-Keypoint is a pure ViT on a foundation backbone pretrained on general web images. It accepts native-aspect-ratio crops and processes them in a dense batch with no distortion and minimal padding. It predicts a continuous (possibly multimodal) Gaussian-mixture density over each keypoint's location and reads out the pose with an efficient mode-seeking step. With 40x fewer FLOPs, our largest model edges out Sapiens-2B on COCO (82.4 vs. 82.2 AP) and surpasses it on COCO-WholeBody (75.9 vs. 74.5 AP), establishing new state-of-the-art results. Despite our high accuracy, all our models run in real time on a T4 GPU, and our smallest model reaches 61.0 AP on COCO-WholeBody in ~1ms per crop. Beyond humans, RF-Keypoint also sets a new state of the art of 84.1 AP on AP-10K. All results use no pose data beyond each benchmark's own training set, except that our COCO-WholeBody models are initialized from COCO.",
+      "headline_zh": "",
+      "intro_zh": [],
+      "tags_zh": []
+    },
+    {
+      "title": "BOING: Optimizing Bayesian Optimization with Information Geometry",
+      "authors": [
+        "Saksham Kiroriwal",
+        "Julius Pfrommer",
+        "Jürgen Beyerer"
+      ],
+      "authors_text": "Saksham Kiroriwal, Julius Pfrommer, Jürgen Beyerer",
+      "arxiv_id": "2612.15950v1",
+      "base_id": "2612.15950",
+      "abs_url": "https://arxiv.org/abs/2612.15950",
+      "pdf_url": "https://arxiv.org/pdf/2612.15950.pdf",
+      "summary": "As the dimensionality of Bayesian Optimization (BO) increases, maximizing the Acquisition Function (AF) becomes the dominant computational bottleneck, even outweighing the cost of updating the model with new evidence. Previous methods rely on iterative numerical optimization, such as gradient-based ADAM, L-BFGS, or trust-region optimization. We introduce BOING, a single-step AF optimizer that exploits the information geometry of the statistical manifold on which the AF is defined. It performs optimization on the manifold (2-dimensional for Gaussian Processes) instead of the high-dimensional input space. BOING achieves competitive or superior BO performance on a wide range of benchmark examples and acquisition functions. We report better AF optimization and multifold computation speedups compared to L-BFGS for high-dimensional BO while using similar GPU memory as other iterative methods like L-BFGS or Adam.",
       "headline_zh": "",
       "intro_zh": [],
       "tags_zh": []
