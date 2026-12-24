@@ -2,13 +2,18 @@
   "site": {
     "title": "arXiv·cs.CV 中文要点汇总"
   },
-  "generated_at": "2026-12-23 19:56:44",
+  "generated_at": "2026-12-24 20:00:04",
   "summary": {
-    "total_dates": 269,
-    "total_papers": 82495,
-    "latest_date": "2026-12-22"
+    "total_dates": 270,
+    "total_papers": 82965,
+    "latest_date": "2026-12-23"
   },
   "dates": [
+    {
+      "date": "2026-12-23",
+      "paper_count": 470,
+      "data_path": "data/2026-12-23.json"
+    },
     {
       "date": "2026-12-22",
       "paper_count": 486,
